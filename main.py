@@ -23,7 +23,7 @@ loginMenu = r"""
 ║                                      ║
 ╚══════════════════════════════════════╝
 
-Select an option (1-2):
+Select an option (1-3):
 """
 
 
@@ -36,6 +36,8 @@ Select an option (1-2):
 accessMethod = -1
 userInput0 = -1
 
+from master_users import takenMasterUsers 
+
 
 
 print("Welcome to PyPass by J1mal.")
@@ -46,6 +48,26 @@ while userInput0 not in (1,2,3):
     print(loginMenu)
     userInput0 = int(input())
 
+username = 0
+password = 0
+
+if userInput0 == 1: # Registering
+  # Details for new master a/c
+  print("Creating a master account...")
+  username = str(input("Username : "))
+
+  if username in (takenMasterUsers):
+    while username in (takenMasterUsers):
+      print("Username taken. Try another.")
+      username = str(input("Username : "))
+
+
+  username = str(input("Password : "))
+       
+
+
+
+  
 
 
 
