@@ -1,3 +1,5 @@
+from user_auth import userAuthScreen
+
 # GOALS : 
 # ASK IF CREATE MASTER ACCOUNT OR LOGIN
 # IF CREATE : ASK USERNAME & PASS
@@ -12,7 +14,8 @@ lolfaceart = r'''  , ; ,   .-'"""'-.   , ; ,
 000       '(  (..-'
             '-'
 '''
-loginMenu = r"""
+
+userAuthScreenUI = r"""
 ╔══════════════════════════════════════╗
 ║          USER AUTHENTICATION         ║
 ╠══════════════════════════════════════╣
@@ -33,36 +36,28 @@ Select an option (1-3):
 
 
 
-accessMethod = -1
-userInput0 = -1
-
-from master_users import takenMasterUsers 
 
 
 
+
+#initial one time print 
 print("Welcome to PyPass by J1mal.")
 print("https://github.com/j1mal/py-pass")
 print(lolfaceart)
 
-while userInput0 not in (1,2,3):
-    print(loginMenu)
-    userInput0 = int(input())
+choice = -111
+print(userAuthScreenUI)
+choice = int(input())
 
-username = 0
-password = 0
-
-if userInput0 == 1: # Registering
-  # Details for new master a/c
-  print("Creating a master account...")
-  username = str(input("Username : "))
-
-  if username in (takenMasterUsers):
-    while username in (takenMasterUsers):
-      print("Username taken. Try another.")
-      username = str(input("Username : "))
+while choice not in [1,2,3]:
+  print("Please choose a number 1-3.")
+  print(userAuthScreenUI)
+  choice = int(input())
+  
+userAuthScreen(choice)
 
 
-  username = str(input("Password : "))
+
        
 
 
