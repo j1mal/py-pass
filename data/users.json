@@ -1,0 +1,17 @@
+{
+    "jamal": {
+        "password_hash": "$argon2id$..."
+    },
+    "alice": {
+        "password_hash": "$argon2id$..."
+    },
+    "Khalid": {
+        "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$OB+ZK75vjKGt4KjXAyqMqA$QmpRFPhMDLbuVCxUSKtmmgbsBNj01L9TS3EMBuxBfv0"
+    },
+    "Abdi": {
+        "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$IrrgFq0gO5q6XgfODkZDnQ$vE8d1psY35us4pXvP6I8sXKYwtTR65bWAYkZGWdBzU4"
+    },
+    "abdi": {
+        "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$jpOuc0HkcraZ9KafEzolPA$NFNF6LnA6zS6QqJcczqZixyyeQPTlLBxf0QjiisLghg"
+    }
+}

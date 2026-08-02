@@ -1,4 +1,5 @@
 from user_auth import userAuthScreen
+from user_auth import loadUserJson
 
 # GOALS : 
 # ASK IF CREATE MASTER ACCOUNT OR LOGIN
@@ -44,13 +45,16 @@ Select an option (1-3):
 print("Welcome to PyPass by J1mal.")
 print("https://github.com/j1mal/py-pass")
 print(lolfaceart)
-
+loadUserJson() # TEST
 choice = -111
 print(userAuthScreenUI)
 choice = int(input())
 
 while choice not in [1,2,3]:
-  print("Please choose a number 1-3.")
+  print("< ------- NOTICE ------- >\n\n\n")
+  print(f"ERROR SELECTING OPTION.")
+  print("PLEASE SELECT 1 , 2 or 3.\n\n\n")
+  print("< ------- NOTICE ------- />")
   print(userAuthScreenUI)
   choice = int(input())
   

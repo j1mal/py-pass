@@ -1,1 +1,1 @@
-takenMasterUsers = ("0","Khalid")
+takenMasterUsers = ["0","Khalid"]
